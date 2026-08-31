@@ -10,8 +10,7 @@ smilemenu [options]
 
 | Option / Argument   | Short Form | Accepts Value        | Description                                  |
 | ------------------- | ---------- | -------------------- | -------------------------------------------- |
-| `--help`            | `-h`       |                      | Displays help on commandline options.        |
-| `--help-all`        |            |                      | Displays help, including generic Qt options. |
+| `--help`            | `-h`       |                      | Show help message                            |
 | `--daemon`          |            |                      | Run the daemon                               |
 | `--prompt`          | `-p`       | `<text>`             | Set a custom prompt                          |
 | `--prompt-position` | `--pp`     | `{entry,top,hidden}` | Prompt position (top, entry, hidden)         |
