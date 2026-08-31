@@ -11,6 +11,7 @@ smilemenu [options]
 | Option / Argument   | Short Form | Accepts Value        | Description                                  |
 | ------------------- | ---------- | -------------------- | -------------------------------------------- |
 | `--help`            | `-h`       |                      | Show help message                            |
+| `--version`         | `-v`       |                      | Show current version                         |
 | `--daemon`          |            |                      | Run the daemon                               |
 | `--prompt`          | `-p`       | `<text>`             | Set a custom prompt                          |
 | `--prompt-position` | `--pp`     | `{entry,top,hidden}` | Prompt position (top, entry, hidden)         |
