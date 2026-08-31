@@ -10,7 +10,7 @@ It has two actions: `list` and `run`.
 
 It also supports tab-separated columns for listing, and for customized fields.
 
-### Example 1 (Simple)
+### 💡 Example 1 (Simple)
 
 ```bash
 #!/usr/bin/env bash
@@ -61,7 +61,7 @@ Vesktop
 Then suppose you selected Steam, it will execute the command for it (launch Steam).
 
 
-### Example 2 (Wallpaper menu)
+### 💡 Example 2 (Wallpaper menu)
 
 ```bash
 #!/usr/bin/env bash
