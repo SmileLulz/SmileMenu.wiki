@@ -79,7 +79,12 @@ list)
 ;;
 
 run)
-    # Wallpaper setter commands here
+    awww img "$2" --transition-type any --transition-step 128 --transition-fps 75
+
+    matugen image "$2" --source-color-index 1 || matugen image "$2" --source-color-index 0
+
+    notify-send -h boolean:transient:true "Theme applied" "Wallpaper and theme updated successfully!"
+
     echo "Selected: $2"
 ;;
 
