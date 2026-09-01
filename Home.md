@@ -7,7 +7,7 @@ Here you can find guides/tutorials, examples, and useful info about how you can 
 ## 🧩 Note (maybe important)
 
 > [!NOTE]
-> If newly installed or modified `.desktop` shortcuts are not showing or launching correctly, just run clear the app chache using `smilemenu --dcache app`. Or manually delete the cache file (`rm ~/.cache/smilemenu/apps_cache.json`).
+> If newly installed or modified `.desktop` shortcuts are not showing or launching correctly, just clear the app chache using `smilemenu --dcache app`. Or manually delete the cache file (`rm ~/.cache/smilemenu/apps_cache.json`).
 >
 > If still not working, clear all cache using `smilemenu --dcache all`. Or manually delete the cache directory (`rm -rf ~/.cache/smilemenu/`).
 >
